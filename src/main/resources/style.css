@@ -1,0 +1,36 @@
+.ust_gosterge{
+    -fx-background-color:#131924;
+    -fx-pref-height:70px;
+    -fx-pref-width:600px;
+}
+.progress-bar{
+    -fx-background-color:transparent;
+    -fx-pref-width: 250px;
+    -fx-pref-height: 25px;
+}
+.progress-bar .track{
+    /*iç alanın rengini değiştik*/
+    -fx-background-color: rgba(19, 25, 36, 0.7);
+    /*iç kenarları yuvarlattık*/
+    -fx-background-radius: 20px;
+    -fx-border-color:#00E0FF; 
+    -fx-border-width:0.5px;
+    -fx-border-radius: 10px;
+    -fx-effect: innershadow(gaussian, rgba(0, 224, 255, 0.5), 3, 0.3, 0, 0);
+    -fx-pref-height:25px;
+}
+
+.progress-bar .bar{
+    -fx-background-color: 
+        linear-gradient(
+            to bottom,
+            #00A8CC 0%,
+            #00E0FF 50%,
+            #00A8CC 100%
+        );
+    -fx-background-radius: 15px;
+    -fx-background-insets: 2px;
+    
+    /* Güçlü parlama */
+    -fx-effect: dropshadow(gaussian, #00E0FF, 5, 0.9, 0, 0);
+}

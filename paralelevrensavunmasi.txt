@@ -1,0 +1,4 @@
+Paralel Evren Savunması
+simülasyon başladı
+Başlangıçta Yaşam Özü:100.0 başlangıçtaki QE:200.0
+================================================
